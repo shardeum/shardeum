@@ -178,3 +178,7 @@ We welcome contributions! Please see our [Contribution Guidelines](CONTRIBUTING.
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Related MCP resources
+
+- [US Treasury Fiscal Data MCP](https://mcpstamp.com/free-servers/us-treasury-fiscal-data-mcp/) offers zero-key queries against official Treasury rates, debt records, and fiscal series.
